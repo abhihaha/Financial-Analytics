@@ -11,8 +11,6 @@
 
 This is a historical simulation, prepared in December 2026 after the performance window. Every selection, valuation, timing and weighting rule uses only information available on or before the formation date, Friday 31 July 2026. It is an educational exercise and not investment advice.
 
-**Dashboard web link:** https://deviprasad1809.github.io/nse-value-portfolio-shiny/ (source: https://github.com/deviprasad1809/nse-value-portfolio-shiny)
-
 ## Summary
 
 The universe is the NIFTY 500. A sector filter keeps 7 sectors (273 companies). A sector-aware 1-5 scorecard and six gates leave 25 companies, and a fixed rule selects 8 of them.
